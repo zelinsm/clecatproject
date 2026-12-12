@@ -4,44 +4,49 @@ title: "Resources"
 
 # Frequently Asked Questions
 
-<details>
-
-<summary><strong>FAQs</strong></summary>
-
-#### What do I do if I see a cat outside?
+<details><summary>What do I do if I found a healthy cat outside?</summary>
 
 In most cases, a cat simply being outside is not an emergency. However, all community cats should be sterilized through trap-neuter-return (TNR). Please see the resource directory below for low-cost spay/neuter resources and information about trapping. Friendly cats can be adopted into homes on your own or through local rescues.
+</details>
 
-##### What do I do if I see [many]{.underline} cats outside?
+<details><summary>What do I do if I found many cats outside?</summary>
 
 Fill out our [Request Form](https://www.clecatproject.org/requesthelp). We prioritize requests for overpopulated colonies, where caretakers are actively engaged, or where there are sick or injured cats. We manage over 80 colonies of nearly 1,000 community cats total around Cleveland. If you need assistance with trapping at your own residence or backyard, we can provide resources or advice, but we are rarely able to provide direct assistance. We encourage residents to rent a trap and trap on their own. Our efforts are best directed toward trapping large, unmanaged colonies where community cat welfare is at its lowest.
+</details>
 
-##### What if the cats are sick or injured?
+<details><summary>What do I do if I found a sick or injured cat?</summary>
 
-If you haven't already, fill out our [Request Form](https://www.clecatproject.org/requesthelp) to seek help from our organization. For urgent cases (such as if a cat was hit by a car), we recommend taking the cat to the closest emergency veterinary hospital:
+If you haven't already, fill out our [Request Form](https://www.clecatproject.org/requesthelp) to seek help from our organization. For urgent cases (such as if a cat was hit by a car), we recommend taking the cat to your closest emergency veterinary hospital and asking about Good Samaritan surrenders:
 
-- MedVet Cleveland West – 24 hours • 216-362-6000 • 20400 Emerald Pkwy, Cleveland, OH 44135
 - Metropolitan Veterinary Hospital – 24 hours • 440-673-3483 • 734 Alpha Dr, Highland Heights, OH 44143
 - West Park Animal Hospital – open until 1 am • 216-252-4500 • 4117 Rocky River Dr, Cleveland, OH 44135
 - VCA Great Lakes – 24 hours • 216-831-6789 • 4760 Richmond Rd, Warrensville Heights, OH 44128
+- MedVet Cleveland West – 24 hours • 216-362-6000 • 20400 Emerald Pkwy, Cleveland, OH 44135
 
-##### What if the cats appear pregnant?
+Cleveland APL may accept sick or injured cats without an appointment during their business hours.
+</details>
+
+<details><summary>What do I do if I found a pregnant cat?</summary>
 
 Cats who appear pregnant are currently accepted for spays at the Cleveland APL without an appointment, Monday-Friday 7:45-8:45 AM.
 
-#### What do I do if I found tiny kittens outside?
+</details>
+
+<details><summary>What do I do if I found tiny kittens outside?</summary>
 
 Don't remove them right away. Fill out our [Found Kittens Form](https://www.clecatproject.org/foundkittens) if you are looking for guidance about tiny kittens, or our [Request Form](https://www.clecatproject.org/requesthelp) if you are looking for direct assistance.
-
-#### How do I get feral cats removed from my property?
+</details>
+<details><summary>How do I get feral cats removed from my property?</summary>
 
 You don't. Healthy feral cats should not be removed from their territory. The most effective and humane approach is Trap-Neuter-Return (TNR). When cats are removed from an area, new unsterilized cats move in and begin breeding. This is known as the [vacuum effect](https://www.alleycat.org/resources/the-vacuum-effect-why-catch-and-kill-doesnt-work/). Cleveland Community Cat Project does not assist with relocating or euthanizing healthy feral cats.
+</details>
 
-#### I took in a community cat. Now what?
+<details><summary>I took in a community cat. Now what?</summary>
 
 We encourage you to review our [Guidance for Requesting Help from Rescues](https://docs.google.com/document/d/1g5sBmzM0LQmfGu1OjFeXQ0WbHX-z3aCtfqgo4vl-C-4/edit?usp=sharing) prior to reaching out to nonprofits. The guide explains how to work with rescues to give your cat the best possible chance of receiving help.
+</details>
 
-#### What if I need to surrender my personal cat?
+<details><summary>What if I need to surrender my personal cat?</summary>
 
 We cannot accept owner surrenders of their personal cats, but we are happy to help connect you with resources so you and your cat can remain together. We encourage owners to exhaust every reasonable option before surrendering an animal. If you must temporarily or permanently surrender your cat, the resource directory below contains a list of other local rescues and shelters. If your cat is urinating inappropriately, we understand how difficult and overwhelming these situations can be. It is a leading cause of surrender and euthanasia. In most cases, it can be resolved with a structured, persistent approach. Even if you think you've tried everything, please read our [Guidance for Feline House-Soiling](https://docs.google.com/document/d/1JZx985gN9qVkeol9T3KDMWKKNVnarqfEbxhL4wncZlA/edit?usp=sharing) before surrendering or euthanizing your cat.
 
@@ -66,8 +71,6 @@ You can rent humane traps from:
 - Cleveland Animal Protective League (APL)
 
 You can also purchase your own trap. We recommend the [Havahart 1079SR](https://www.amazon.com/Havahart-1-Door-Raccoons-Groundhogs-Opossums/dp/B00004RAMT/ref=sr_1_5_pp?crid=1LRW6BPG7BNY6&dib=eyJ2IjoiMSJ9.c_BN25DMZqLtSoTmsvs3fuGPwQmDIumTrPyWdu7ZKfGXzChgdqnYRBndVDyO2FHQGn0ASwputTLb9-xC47U4LelAYPpvJZbgyhhWoFXjlUdMlqoUNqLtxjpluOgjgCLt_n5TEGiOYvz-Bgg5XztyoWQvG3V1_2gLtpAr2vlMBcFaR962vDlB51dH8yr-aLLpz20fsocVeAq5toSYvvzYtFYhXI6qcR601OBeZ7oVG73FspyWoRcJew4Kcv0vXukpxG3oxS2O3lXoo2U5veRYZQVIKnKYd5_Z3eWMcDHOKfc.K6g-3PF8vGwaHDJQVTXID31jgh7x5LWuf7dMM8va_KM&dib_tag=se&keywords=havahart+trap&qid=1730055917&sprefix=Havart+%2Caps%2C124&sr=8-5) model: [How to set a Havahart 1079 trap (video)](https://www.youtube.com/watch?v=yrbWPrwHmr8).
-
-As of May 11, 2026, **Brooklyn & Parma Heights Animal Control** offers a TNR program for residents of Parma Heights. If you are a resident of **Parma Heights**, you may email [mbraude\@brooklynohio.gov](mailto:mbraude@brooklynohio.gov) with your full name, street and approximate number of cats.
 
 ## Low-Cost Spay/Neuter
 

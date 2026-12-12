@@ -1,0 +1,36 @@
+
+```{=html}
+<div style="display: flex; align-items: flex-start; gap: 2rem; margin-bottom: 2rem;">
+
+  <video
+    autoplay
+    muted
+    loop
+    playsinline
+    preload="auto"
+    poster="images/found_kittens_thumbnail.png"
+    style="width:350px; max-width:40%; border-radius:12px; flex-shrink:0;">
+
+    <source src="images/found_kittens_wider.mp4" type="video/mp4">
+
+  </video>
+
+  <div>
+```
+
+### Before You Pick Up the Kittens
+
+In most cases, healthy kittens are **not** orphaned. Mother cats frequently leave their kittens alone while searching for food and will usually return once people leave the area.
+
+Before intervening:
+
+- Verify they are actually kittens. Small adult cats are commonly mistaken for kittens.
+- Watch from a distance for several hours to see whether the mother returns.
+- Do **not** remove healthy kittens simply because they are alone.
+- Only intervene immediately if the kittens are cold, injured, covered in flies, or the mother is confirmed deceased.
+
+```{=html}
+  </div>
+
+</div>
+```

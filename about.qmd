@@ -5,7 +5,7 @@ toc: false
 
 ## What We Do
 
-We're one of the only organizations in Cleveland that combines targeted Trap-Neuter-Return (TNR), advanced veterinary care, rescue, and foster-based adoption for community cats. Our integrated veterinary team routinely provides lifesaving treatments for community cats that might otherwise be euthanized. From trapping cats in the field to performing surgery, treating serious injuries, fostering kittens, and placing friendly cats into permanent homes, we provide comprehensive care under one organization.
+We're one of the only organizations in Cleveland that combines targeted Trap-Neuter-Return (TNR), advanced veterinary care, rescue, and foster-based adoption for community cats. Our integrated veterinary team routinely provides lifesaving treatments for community cats that might otherwise be euthanized.
 
 ::::::: grid
 ::: {.g-col-6 .text-center}

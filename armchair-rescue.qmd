@@ -1,0 +1,17 @@
+---
+title: "Redirecting..."
+format: html
+page-layout: full
+---
+
+```{=html}
+<meta http-equiv="refresh" content="0; url=/feedback.html">
+
+<script>
+window.location.href = "/feedback.html";
+</script>
+
+<p>
+Redirecting to <a href="/feedback.html">Feedback</a>...
+</p>
+```

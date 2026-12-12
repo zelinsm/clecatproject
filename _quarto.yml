@@ -34,6 +34,8 @@ website:
         text: Foster
       - href: volunteer.qmd
         text: Volunteer
+      - href: cathouses.qmd
+        text: Request Cat Houses
       - href: team.qmd
         text: Leadership Team
       - href: resources.qmd
